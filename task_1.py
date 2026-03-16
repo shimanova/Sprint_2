@@ -37,6 +37,5 @@ case = ExtendedCase(
     'Открыть сервис', 
     'Яндекс Браузер'
 )
-
 # Вызываем метод print_test_case_info() для объекта case
 case.print_test_case_info()

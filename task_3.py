@@ -31,21 +31,14 @@ class PointsForMeters:
 
 
 class TotalPoints(PointsForPlace, PointsForMeters):
-    # Метод можно сделать статическим, так как он не использует self
-    @staticmethod
-    def get_total_points(meters, place):
-        # Создаем временные объекты для расчета
-        place_calc = PointsForPlace()
-        meters_calc = PointsForMeters()
-        
-        # Получаем очки за место и за метры
-        place_points = place_calc.get_points_for_place(place)
-        meters_points = meters_calc.get_points_for_meters(meters)
+    def get_total_points(self, meters, place):
+        # Используем унаследованные методы через self
+        place_points = self.get_points_for_place(place)
+        meters_points = self.get_points_for_meters(meters)
         
         # Суммируем результаты
         total = place_points + meters_points
         return total
-
 
 # Тестирование
 points_for_place = PointsForPlace()

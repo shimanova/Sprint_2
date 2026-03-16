@@ -27,4 +27,4 @@ print(comedy_result)
 
 # Создаем объект класса Drama и вызываем метод add_movie()
 drama_result = Drama().add_movie('Оружейный барон')
-print(drama_result)
+print(drama_result)  

@@ -31,7 +31,6 @@ class EmployeeSalary:
         """Расчет заработной платы: hours * hourly_payment"""
         return self.hours * self.hourly_payment
 
-
 # Пример использования
 if __name__ == "__main__":
     # Создание сотрудника с известными часами
